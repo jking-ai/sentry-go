@@ -1,5 +1,9 @@
 # Sentry-Go
 
+![Status: Deprecated](https://img.shields.io/badge/status-deprecated%20%C2%B7%202026--12--20-lightgrey)
+
+> **Deprecated on December 20, 2026.** This experiment is no longer maintained, and its hosted deployment has been shut down. It was built on LLM models that newer releases have since replaced. The code stays here for reference. Labs: https://labs.jking.ai
+
 **Autonomous Incident Remediation Agent built with Go ADK v2.0.**
 
 ---
